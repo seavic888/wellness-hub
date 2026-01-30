@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/wellness-hub/static/css/main.e6c13ad2.css",
+    "main.js": "/wellness-hub/static/js/main.f6652645.js",
+    "static/js/453.15565087.chunk.js": "/wellness-hub/static/js/453.15565087.chunk.js",
+    "index.html": "/wellness-hub/index.html",
+    "main.e6c13ad2.css.map": "/wellness-hub/static/css/main.e6c13ad2.css.map",
+    "main.f6652645.js.map": "/wellness-hub/static/js/main.f6652645.js.map",
+    "453.15565087.chunk.js.map": "/wellness-hub/static/js/453.15565087.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.f6652645.js"
+  ]
+}
